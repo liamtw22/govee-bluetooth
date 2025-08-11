@@ -1,0 +1,49 @@
+package com.govee.base_h71xx.sku_base.chart.viewmodel;
+
+import com.govee.mvvm.network.BaseResponse;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+
+@DebugMetadata(c = "com.govee.base_h71xx.sku_base.chart.viewmodel.ServiceDataOpH71xxNew$request$1$2$1$1$2$1", f = "ServiceDataOpH71xxNew.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes9.dex */
+final class ServiceDataOpH71xxNew$request$1$2$1$1$2$1 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    final /* synthetic */ BaseResponse<T> $it;
+    final /* synthetic */ Function1<String, Unit> $msg;
+    int label;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    ServiceDataOpH71xxNew$request$1$2$1$1$2$1(Function1<? super String, Unit> function1, BaseResponse<T> baseResponse, Continuation<? super ServiceDataOpH71xxNew$request$1$2$1$1$2$1> continuation) {
+        super(2, continuation);
+        this.$msg = function1;
+        this.$it = baseResponse;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new ServiceDataOpH71xxNew$request$1$2$1$1$2$1(this.$msg, this.$it, continuation);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        ResultKt.throwOnFailure(obj);
+        this.$msg.invoke(this.$it.getRespMsg());
+        return Unit.f141676a;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((ServiceDataOpH71xxNew$request$1$2$1$1$2$1) create(coroutineScope, continuation)).invokeSuspend(Unit.f141676a);
+    }
+}

@@ -1,0 +1,19 @@
+package com.govee.base_h71xx.sku_base.shop;
+
+import kotlin.jvm.functions.Function1;
+
+/* loaded from: classes9.dex */
+public final /* synthetic */ class e implements Function1 {
+
+    /* renamed from: d */
+    public final /* synthetic */ SkuAccessoryService f79127d;
+
+    public /* synthetic */ e(SkuAccessoryService skuAccessoryService) {
+        this = skuAccessoryService;
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Object invoke(Object obj) {
+        return SkuAccessoryService.h(singletonHolder4Arg, this, ((Boolean) obj).booleanValue());
+    }
+}

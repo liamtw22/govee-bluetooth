@@ -1,0 +1,43 @@
+package com.govee.base_h71xx.sku_base.chart;
+
+import com.govee.base2newth.chart.DataGroup;
+import com.govee.base_h71xx.sku_base.chart.ChartController4Mode;
+
+/* loaded from: classes9.dex */
+public final class H71xxThChartDetailAc$initChart$3 implements ChartController4Mode.UpdateDataListener {
+
+    public /* synthetic */ class WhenMappings {
+
+        /* renamed from: a */
+        public static final /* synthetic */ int[] f78823a;
+
+        static {
+            int[] iArr = new int[DataGroup.values().length];
+            try {
+                iArr[DataGroup.hour.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[DataGroup.week.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            f78823a = iArr;
+        }
+    }
+
+    H71xxThChartDetailAc$initChart$3() {
+    }
+
+    @Override // com.govee.base_h71xx.sku_base.chart.ChartController4Mode.UpdateDataListener
+    public void update() {
+        DataGroup dataGroup = this.f78822a.f78803k0;
+        int i2 = dataGroup == null ? -1 : WhenMappings.f78823a[dataGroup.ordinal()];
+        if (i2 == 1) {
+            this.f78822a.A3();
+        } else if (i2 != 2) {
+            this.f78822a.y3();
+        } else {
+            this.f78822a.w3();
+        }
+    }
+}
